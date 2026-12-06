@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>متجر Step &amp; Style — اشتروا كوتشيكم على واتساب</title>
+<meta name="description" content="كوتشيات رجالي وحريمي وأطفالي من Step &amp; Style. شوفوا الموديلات والأسعار، اختاروا المقاس، واشتروا على واتساب. التوصيل جوه المحلة الكبرى، والدفع عند الاستلام أو إنستاباي، ومعاينة قبل الدفع.">
+<link rel="icon" href="img/logo-yellow.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f4f2;--surface:#fff;--surface2:#ececea;--ink:#17181c;--ink2:#4b4e57;--line:#deddd8;--brand:#ffc400;--brand-ink:#17181c;--dark:#17181c;--dark2:#23242a;--wa:#1faa55;--wa-dark:#178a44;--chip:#fff;--shadow:0 10px 30px rgba(20,20,25,.10);--radius:18px;
+--save-bg:#fdeceb;--save-ink:#b3271e;--limited:#b3540a;--warn-bg:#fdf0ec;--warn-line:#e5a08d;--warn-ink:#7a2d16}
+@media (prefers-color-scheme:dark){:root{--bg:#121317;--surface:#1c1d22;--surface2:#26272e;--ink:#f5f4ef;--ink2:#b9bbc2;--line:#33343c;--chip:#1c1d22;--save-bg:#3d2226;--save-ink:#ff9d94;--limited:#ffb35c;--warn-bg:#3a2320;--warn-line:#7a4636;--warn-ink:#ffc9b8}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Cairo",system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.7;background:var(--bg);color:var(--ink)}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:30;background:var(--dark);color:#fff;border-bottom:3px solid var(--brand)}
+header.top .wrap{display:flex;align-items:center;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand img{width:42px;height:42px;border-radius:50%}
+.brand b{display:block;font-weight:900;font-size:17px;line-height:1.2}
+.brand small{display:block;font-size:11.5px;color:#cfd0d6;line-height:1.2}
+nav.main{display:flex;gap:16px;font-weight:700;font-size:14.5px}
+nav.main a{text-decoration:none;color:#e9e9ee}
+.hbtn{border:0;border-radius:999px;padding:7px 13px;font-weight:800;font-size:14px;text-decoration:none;white-space:nowrap}
+.hcart{background:var(--dark2);color:#fff;border:1px solid #3a3b44}
+.hcart .badge{display:inline-block;min-width:20px;text-align:center;background:var(--brand);color:var(--brand-ink);border-radius:999px;font-size:12px;padding:0 5px;margin-inline-start:4px}
+.hwa{background:var(--wa);color:#fff}
+@media (max-width:640px){nav.main{display:none}}
+.hero{background:var(--dark);color:#fff;padding:34px 0 30px}
+.hero h1{margin:0 0 10px;font-size:clamp(28px,5.4vw,44px);font-weight:900;line-height:1.3}
+.hero h1 span{color:var(--brand)}
+.hero p{margin:0 0 18px;color:#d8d9de;max-width:640px;font-size:15.5px}
+.cta{display:inline-block;background:var(--brand);color:var(--brand-ink);font-weight:900;border-radius:999px;padding:11px 24px;text-decoration:none}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pills span{background:#26272e;border:1px solid #3a3b44;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.filters{position:sticky;top:65px;z-index:20;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}
+.filters .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 16px;font-weight:800;font-size:14px}
+.chip.on{background:var(--dark);color:#fff;border-color:var(--dark)}
+@media (prefers-color-scheme:dark){.chip.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}}
+.count{margin-inline-start:auto;color:var(--ink2);font-weight:700;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:18px 0 8px}
+@media (max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:10px}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card .ph{background:#2a2b31;aspect-ratio:1/1;cursor:pointer;display:block;border:0;padding:0;width:100%}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card .body{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cat{align-self:flex-start;background:var(--surface2);border-radius:999px;padding:1px 10px;font-size:12px;font-weight:800;color:var(--ink2)}
+.card h3{margin:0;font-size:16.5px;font-weight:800;line-height:1.45}
+.prices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.price{background:var(--brand);color:var(--brand-ink);border-radius:999px;padding:1px 12px;font-weight:900;font-size:19px}
+.old{color:var(--ink2);text-decoration:line-through;font-weight:700;font-size:14px}
+.save{align-self:flex-start;background:var(--save-bg);color:var(--save-ink);border-radius:8px;padding:0 8px;font-weight:800;font-size:12.5px}
+.sizes-line{font-size:13.5px;color:var(--ink2);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:0 9px;font-size:12px;font-weight:700;color:var(--ink2)}
+.limited{color:var(--limited);font-weight:800;font-size:12.5px}
+.buy{margin-top:auto;border:0;background:var(--dark);color:#fff;border-radius:12px;padding:10px;font-weight:900;font-size:15.5px}
+@media (prefers-color-scheme:dark){.buy{background:var(--brand);color:var(--brand-ink)}}
+@media (max-width:520px){.card h3{font-size:14.5px}.price{font-size:16px}.card .body{padding:10px}.buy{font-size:14px}}
+section.blk{padding:30px 0 6px}
+section.blk h2{margin:0 0 4px;font-size:clamp(22px,4vw,30px);font-weight:900}
+section.blk .sub{margin:0 0 16px;color:var(--ink2)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.box h3{margin:0 0 6px;font-size:17px;font-weight:900}
+.box p{margin:0;color:var(--ink2);font-size:14.5px}
+.box p b{color:var(--ink)}
+.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:var(--brand-ink);font-weight:900;margin-bottom:8px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer}
+details p{margin:8px 0 0;color:var(--ink2);font-size:14.5px}
+footer{background:var(--dark);color:#e6e6ea;margin-top:34px;padding:28px 0 90px}
+footer .cols{gap:22px}
+footer h4{margin:0 0 6px;font-size:16px;font-weight:900;color:#fff}
+footer p{margin:0 0 6px;font-size:14px;color:#cfd0d6}
+.soc{display:flex;gap:8px;margin-top:8px}
+.soc a{border:1px solid #3a3b44;background:#26272e;border-radius:999px;padding:3px 14px;font-weight:700;font-size:13.5px;text-decoration:none}
+.fab{position:fixed;bottom:16px;z-index:40;border:0;border-radius:999px;padding:10px 16px;font-weight:900;font-size:14.5px;box-shadow:0 8px 24px rgba(0,0,0,.28);text-decoration:none}
+.fab-wa{inset-inline-start:14px;background:var(--wa);color:#fff}
+.fab-cart{inset-inline-end:14px;background:var(--brand);color:var(--brand-ink)}
+.toast{position:fixed;bottom:74px;left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;border:1px solid #3a3b44;border-radius:12px;padding:9px 16px;font-weight:700;font-size:14px;z-index:70;max-width:92vw;text-align:center}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--surface);color:var(--ink);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px 22px}
+@media (min-width:640px){.overlay{align-items:center}.sheet{border-radius:22px}}
+.sheet-head{display:flex;gap:12px;align-items:flex-start}
+.sheet-head img{width:96px;height:96px;object-fit:cover;border-radius:14px;background:#2a2b31;flex:none}
+.sheet h3{margin:0 0 2px;font-size:17px;font-weight:900;line-height:1.4}
+.x{margin-inline-start:auto;border:0;background:var(--surface2);color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:17px;font-weight:900;flex:none}
+.code{font-size:13px;color:var(--ink2);font-weight:700;margin:8px 0 0}
+.code b{color:var(--ink);direction:ltr;unicode-bidi:isolate}
+.desc{color:var(--ink2);font-size:14px;margin:8px 0}
+.lbl{font-weight:800;margin:12px 0 6px;font-size:14.5px}
+.szs{display:flex;flex-wrap:wrap;gap:8px}
+.sz{min-width:56px;border:2px solid var(--line);background:var(--chip);color:var(--ink);border-radius:12px;padding:6px 8px;font-weight:900;font-size:16px;line-height:1.25}
+.sz small{display:block;font-size:10.5px;color:#c22;font-weight:800}
+.sz.off{border-style:dashed;opacity:.7}
+.sz.sel{border-color:var(--dark);background:var(--dark);color:#fff}
+.sz.off.sel{border-color:#7a1f1f;background:#7a1f1f;color:#fff;opacity:1}
+.sz.off.sel small{color:#ffd0d0}
+.fld{display:block;margin-bottom:8px}
+.fld span{display:block;font-size:13px;font-weight:700;color:var(--ink2)}
+.fld input{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:9px 11px;font-family:inherit;font-size:15px}
+.warn{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:12px;padding:9px 12px;font-size:13.5px;font-weight:600;margin:10px 0}
+.err{color:#c22;font-weight:800;font-size:13.5px;min-height:0;margin:6px 0}
+.wabtn{width:100%;border:0;background:var(--wa);color:#fff;border-radius:12px;padding:12px;font-weight:900;font-size:15.5px;margin-top:6px}
+.secbtn{width:100%;border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:12px;padding:10px;font-weight:900;font-size:15px;margin-top:8px}
+.note{font-size:12.5px;color:var(--ink2);margin:10px 0 0}
+.hint{background:var(--surface2);border-radius:12px;padding:8px 12px;font-size:13.5px;font-weight:700;margin-top:10px}
+.hint button{border:0;background:none;color:inherit;font-weight:900;text-decoration:underline;padding:0;font-size:inherit}
+.line{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:9px 0}
+.line div{flex:1}
+.line b{display:block;font-size:14.5px;line-height:1.4}
+.line small{color:var(--ink2);font-weight:700}
+.line button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:2px 12px;font-weight:800;font-size:13px}
+.total{display:flex;justify-content:space-between;font-weight:900;font-size:18px;margin-top:12px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo-yellow.svg" alt="Step &amp; Style"><span><b>Step &amp; Style</b><small>Fashion in Every Step</small></span></a>
+  <nav class="main"><a href="#models">الموديلات</a><a href="#how">إزاي تشتروا</a><a href="#delivery">التوصيل والدفع</a></nav>
+  <button class="hbtn hcart" id="hcart" type="button">🛒 السلة<span class="badge" id="hbadge">0</span></button>
+  <a class="hbtn hwa" id="hwa" target="_blank" rel="noopener">💬 واتساب</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <h1>ستايلكم يبدأ من <span>خطوتكم</span> 👟</h1>
+  <p>كوتشيات رجالي وحريمي وأطفالي. اتفرجوا على الموديلات والأسعار، اختاروا المقاس اللي يناسبكم، واشتروا على طول برسالة واتساب — وهنرد عليكم بسرعة نأكد الشراء.</p>
+  <a class="cta" href="#models">شوفوا الموديلات</a>
+  <div class="pills"><span>نعل PVC</span><span>فرش ناعم وطري</span><span>معاينة قبل الدفع</span><span>التوصيل جوه المحلة الكبرى</span><span>شغالين من 10 صباحاً لـ 10 مساءً</span></div>
+</div></div>
+
+<div class="filters" id="models"><div class="wrap">
+  <button class="chip on" data-f="all" type="button">الكل</button>
+  <button class="chip" data-f="men" type="button">رجالي</button>
+  <button class="chip" data-f="women" type="button">حريمي</button>
+  <button class="chip" data-f="kids" type="button">أطفالي</button>
+  <span class="count" id="count"></span>
+</div></div>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <p id="loadErr" class="err" hidden>الموديلات ما اتحمّلتش. حدّثوا الصفحة أو كلمونا على واتساب.</p>
+
+  <section class="blk" id="how">
+    <h2>إزاي تشتروا؟</h2>
+    <p class="sub">الشراء عندنا مباشر على واتساب: بتأكدوا الطلب هناك، والدفع عند الاستلام — مفيش دفع أونلاين.</p>
+    <div class="cols">
+      <div class="box"><span class="num">1</span><h3>اختاروا الموديل والمقاس</h3><p>اتفرجوا على الموديلات، ودوسوا «اشتروا دلوقتي» واختاروا مقاسكم. ولو عايزين أكتر من موديل، ضيفوا كل واحد للسلة وكمّلوا تسوّق.</p></div>
+      <div class="box"><span class="num">2</span><h3>حطوا بياناتكم وابعتوا الشراء</h3><p>بيفتح واتساب برسالة جاهزة فيها الموديلات والمقاسات والإجمالي، واكتبوا اسمكم ورقمكم وعنوانكم مرة واحدة وابعتوها.</p></div>
+      <div class="box"><span class="num">3</span><h3>هنأكد ونوصل</h3><p>هنرد عليكم بسرعة نأكد الشراء، ونوصله لحد البيت جوه المحلة الكبرى، وتعاينوا قبل ما تدفعوا كاش أو إنستاباي.</p></div>
+    </div>
+  </section>
+
+  <section class="blk" id="delivery">
+    <h2>التوصيل والدفع</h2>
+    <p class="sub">كل حاجة واضحة من الأول، واسألونا على واتساب عن أي تفاصيل.</p>
+    <div class="cols">
+      <div class="box"><h3>🚚 التوصيل</h3><p>التوصيل جوه المحلة الكبرى بس حالياً، وبيوصل لحد باب البيت. كلمونا على واتساب وهنظبط معاكم كل التفاصيل.</p></div>
+      <div class="box"><h3>💵 الدفع</h3><p>الدفع عند الاستلام كاش، أو تحويل إنستاباي. مفيش دفع مقدم.</p></div>
+      <div class="box"><h3>👀 المعاينة والاستبدال والاسترجاع</h3><p>الكوتشي بيوصلكم لحد البيت وتعاينوه وتتأكدوا من المقاس والشكل بنفسكم <b>قبل ما تدفعوا</b>؛ ولو رجّعتوه عند المعاينة، <b>بتدفعوا رسوم الشحن بس</b>. ولو المقاس مش مظبوط، الاستبدال أو الاسترجاع متاح <b>في نفس يوم الاستلام بس</b>، و<b>رسوم الشحن مرة تانية على العميل</b>. كلمونا على واتساب على طول وهنظبطها معاكم.</p></div>
+    </div>
+  </section>
+
+  <section class="blk" id="faq">
+    <h2>أسئلة بتتكرر</h2>
+    <details><summary>الشراء بيتم إزاي والدفع امتى؟</summary><p>بتدوسوا «اشتروا دلوقتي»، وبيفتح واتساب برسالة فيها الموديل والمقاس وبياناتكم. إحنا بنأكد الشراء هناك، والدفع بيكون عند الاستلام كاش أو بإنستاباي بعد ما تعاينوا الكوتشي — مفيش دفع أونلاين.</p></details>
+    <details><summary>المقاس اللي عايزه مش متاح؟</summary><p>اختاروا المقاس برضه وهتظهرلكم رسالة إنه مش موجود حالياً، والزرار هيبقى «حجز» بدل «شراء». تقدروا تحجزوه وتستنوه في الطلبية الجديدة وتبعتوا بيانات الحجز على واتساب، أو تغيروا الموديل أو المقاس من باقي الموديلات المتاحة.</p></details>
+    <details><summary>بتوصلوا بره المحلة الكبرى؟</summary><p>حالياً التوصيل جوه المحلة الكبرى بس. لو مكانكم قريب واسألتونا على واتساب هنقولكم على طول ينفع ولا لأ.</p></details>
+  </section>
+</main>
+
+<footer><div class="wrap cols">
+  <div><h4>Step &amp; Style — Fashion in Every Step</h4><p>كوتشيات رجالي وحريمي وأطفالي في المحلة الكبرى.</p><p>ساعات العمل: كل يوم من 10 صباحاً لـ 10 مساءً.</p></div>
+  <div><h4>كلمونا</h4><p>واتساب: <a href="https://wa.me/201027129918" target="_blank" rel="noopener">01027129918</a></p><div class="soc"><a href="https://www.facebook.com/step.style40" target="_blank" rel="noopener">فيسبوك</a><a href="https://www.instagram.com/step.style40" target="_blank" rel="noopener">انستجرام</a></div></div>
+  <div><h4>الشراء</h4><p>اختاروا أي موديل من فوق، حددوا المقاس، ودوسوا «اشتروا دلوقتي» — هيفتح واتساب برسالة جاهزة، حطوا بياناتكم وابعتوها وهنرد عليكم بسرعة نأكد الشراء.</p></div>
+</div></footer>
+
+<a class="fab fab-wa" id="fwa" target="_blank" rel="noopener">💬 كلمونا واتساب</a>
+<button class="fab fab-cart" id="fcart" type="button" hidden></button>
+<div class="toast" id="toast" hidden></div>
+
+<!-- نافذة الشراء -->
+<div class="overlay" id="buyOv" hidden><div class="sheet" role="dialog" aria-modal="true">
+  <div class="sheet-head"><img id="bImg" alt=""><div><h3 id="bName"></h3><div class="prices"><span>السعر:</span><span class="old" id="bOld"></span><span class="price" id="bPrice"></span><span class="save">وفّروا <span id="bSave"></span> جنيه</span></div></div><button class="x" data-close type="button" aria-label="إغلاق">✕</button></div>
+  <p class="desc" id="bDesc"></p>
+  <div class="tags"><span>نعل PVC</span><span>فرش ناعم وطري</span><span>معاينة قبل الدفع</span></div>
+  <p class="code">كود الطلب: <b id="bCode"></b></p>
+  <p class="lbl">اختاروا المقاس *</p>
+  <div class="szs" id="bSizes"></div>
+  <div class="warn" id="bWarn" hidden>⚠️ المنتج ده بالمقاس ده مش موجود حالياً. تحبوا تحجزوه وتستنوه في الطلبية الجديدة؟ دوسوا «احجزوا على واتساب» وسيبوا بيانات الحجز. أو لو حابين تغيروا الموديل أو المقاس، اقفلوا النافذة وشوفوا باقي الموديلات والمقاسات المتاحة.</div>
+  <p class="lbl">بياناتكم (بتتبعت مع الطلب على واتساب)</p>
+  <div data-fields></div>
+  <div class="warn">👀 معاينة قبل الدفع: لو رجّعتوا المنتج عند المعاينة، بتدفعوا رسوم الشحن بس. والاستبدال أو الاسترجاع للمقاس في نفس يوم الاستلام بس، ورسوم الشحن على العميل.</div>
+  <p class="err" id="bErr"></p>
+  <button class="wabtn" id="bGo" type="button"></button>
+  <button class="secbtn" id="bAdd" type="button">🛒 أضف للسلة وكمّلوا تسوّق</button>
+  <p class="note" id="bNote"></p>
+  <div class="hint" id="bHint" hidden></div>
+</div></div>
+
+<!-- نافذة السلة -->
+<div class="overlay" id="cartOv" hidden><div class="sheet" role="dialog" aria-modal="true">
+  <div class="sheet-head"><div><h3>🛒 سلة الشراء</h3><p class="code" style="margin:0">كود الطلب: <b id="cCode">—</b></p></div><button class="x" data-close type="button" aria-label="إغلاق">✕</button></div>
+  <div id="cLines"></div>
+  <div class="total"><span>الإجمالي</span><span id="cTotal"></span></div>
+  <p class="note">الإجمالي من غير سعر التوصيل — التوصيل بيتحسب حسب مكانكم جوه المحلة الكبرى وهنأكده معاكم على واتساب.</p>
+  <p class="lbl">بياناتكم (بتتبعت مرة واحدة مع طلب السلة كله على واتساب)</p>
+  <div data-fields></div>
+  <div class="warn">👀 معاينة قبل الدفع: لو رجّعتوا المنتج عند المعاينة، بتدفعوا رسوم الشحن بس. والاستبدال أو الاسترجاع للمقاس في نفس يوم الاستلام بس، ورسوم الشحن على العميل.</div>
+  <p class="err" id="cErr"></p>
+  <button class="wabtn" id="cGo" type="button">💬 إتمام الطلب على واتساب</button>
+  <button class="secbtn" data-close type="button">كمّلوا تسوّق</button>
+  <p class="note">هيفتح واتساب برسالة واحدة فيها كود الطلب وكل الموديلات اللي في السلة والمقاسات والأسعار والإجمالي وبياناتكم. ابعتوها وهنرد عليكم بسرعة نأكد الشراء، والدفع عند الاستلام.</p>
+</div></div>
+
+<script>
+(function(){
+"use strict";
+var WA="201027129918", DISCOUNT=50, PRODUCTS=[];
+var CAT={men:"رجالي",women:"حريمي",kids:"أطفالي"};
+var cart=[], cartCode="", cur=null, curSize=null, curCode="";
+var cust={name:"",phone:"",address:"",phone2:""};
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function makeCode(){var A="ABCDEFGHJKMNPQRSTUVWXYZ";function L(){return A[Math.floor(Math.random()*A.length)]}function D(){return Math.floor(Math.random()*10)}return "SS#"+L()+D()+L()+"-"+D()+D()+D()}
+function waOpen(text){window.open("https://wa.me/"+WA+(text?"?text="+encodeURIComponent(text):""),"_blank")}
+function toast(t){var el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){el.hidden=true},2600)}
+function isOff(p,s){return (p.unavailable||[]).indexOf(s)>-1}
+
+/* حقول البيانات المشتركة بين النافذتين */
+var FIELDS=[["name","الاسم *","مثال: أحمد محمد","text"],["phone","رقم الموبايل *","01xxxxxxxxx","tel"],["address","العنوان في المحلة الكبرى","الحي / الشارع / علامة مميزة","text"],["phone2","رقم موبايل تاني (احتياطي — اختياري)","","tel"]];
+Array.prototype.forEach.call(document.querySelectorAll("[data-fields]"),function(box){
+  FIELDS.forEach(function(f){var l=document.createElement("label");l.className="fld";l.innerHTML="<span>"+f[1]+"</span>";var i=document.createElement("input");i.type=f[3];i.placeholder=f[2];i.setAttribute("data-k",f[0]);i.addEventListener("input",function(){cust[f[0]]=i.value;syncFields(i)});l.appendChild(i);box.appendChild(l)});
+});
+function syncFields(except){Array.prototype.forEach.call(document.querySelectorAll("input[data-k]"),function(i){if(i!==except)i.value=cust[i.getAttribute("data-k")]})}
+function custLines(){var a=["• الاسم: "+cust.name.trim(),"• الموبايل: "+cust.phone.trim()];if(cust.phone2.trim())a.push("• موبايل احتياطي: "+cust.phone2.trim());if(cust.address.trim())a.push("• العنوان: "+cust.address.trim());return a}
+function custErr(){if(!cust.name.trim())return "اكتبوا الاسم عشان نقدر نكمل معاكم صح 👇";if(!cust.phone.trim())return "اكتبوا رقم الموبايل عشان نتواصل معاكم بخصوص الطلب 👇";return ""}
+
+/* الكروت */
+function render(f){
+  var g=$("grid");g.innerHTML="";var n=0;
+  PRODUCTS.forEach(function(p){
+    if(f!=="all"&&p.category!==f)return;n++;
+    var a=document.createElement("article");a.className="card";
+    a.innerHTML='<button class="ph" type="button" aria-label="'+esc(p.name)+'"><img loading="lazy" src="'+esc(p.image)+'" alt="'+esc(p.name)+'"></button><div class="body"><span class="cat">'+CAT[p.category]+'</span><h3>'+esc(p.name)+'</h3><div class="prices"><span class="price">'+p.price+' جنيه</span><span class="old">'+(p.price+DISCOUNT)+' جنيه</span></div><span class="save">وفّروا '+DISCOUNT+' جنيه 🏷️</span><span class="sizes-line">مقاسات من '+p.sizes[0]+' لـ '+p.sizes[p.sizes.length-1]+'</span><div class="tags"><span>نعل PVC</span><span>فرش ناعم وطري</span></div><span class="limited">كمية محدودة من كل مقاس</span><button class="buy" type="button">🛒 اشتروا دلوقتي</button></div>';
+    a.querySelector(".ph").addEventListener("click",function(){openBuy(p)});
+    a.querySelector(".buy").addEventListener("click",function(){openBuy(p)});
+    g.appendChild(a);
+  });
+  $("count").textContent=n+" موديل";
+}
+Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(c){c.addEventListener("click",function(){Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(x){x.classList.remove("on")});c.classList.add("on");render(c.getAttribute("data-f"))})});
+
+/* نافذة الشراء */
+function openBuy(p){
+  cur=p;curSize=null;curCode=makeCode();
+  $("bImg").src=p.image;$("bImg").alt=p.name;$("bName").textContent=p.name;
+  $("bOld").textContent=(p.price+DISCOUNT)+" جنيه";$("bPrice").textContent=p.price+" جنيه";$("bSave").textContent=DISCOUNT;
+  $("bDesc").textContent=p.description||"";$("bCode").textContent=curCode;$("bErr").textContent="";
+  var box=$("bSizes");box.innerHTML="";
+  p.sizes.forEach(function(s){var b=document.createElement("button");b.type="button";b.className="sz"+(isOff(p,s)?" off":"");b.innerHTML=s+(isOff(p,s)?"<small>مش متاح</small>":"");b.addEventListener("click",function(){curSize=s;Array.prototype.forEach.call(box.children,function(x){x.classList.remove("sel")});b.classList.add("sel");$("bErr").textContent="";buyState()});box.appendChild(b)});
+  syncFields();buyState();hint();show("buyOv");
+}
+function buyState(){
+  var off=cur&&curSize!==null&&isOff(cur,curSize);
+  $("bWarn").hidden=!off;$("bAdd").hidden=!!off;
+  $("bGo").textContent=off?"💬 احجزوا على واتساب":"💬 تأكيد الشراء على واتساب";
+  $("bNote").textContent=off?"المقاس ده مش متاح حالياً، فالزرار بقى «حجز» بدل «شراء»: ابعتوا بيانات الحجز على واتساب وهنحجزه ليكم لأول ما يوصل في الطلبية الجديدة، وهنرد عليكم بسرعة. أو غيروا الموديل أو المقاس من باقي الموديلات.":"هيفتح واتساب برسالة جاهزة فيها كود الطلب والموديل والمقاس وبياناتكم. ابعتوها وهنرد عليكم بسرعة نأكد الشراء، والدفع عند الاستلام. أو ضيفوا الموديل ده للسلة وكمّلوا تسوّق لو عايزين أكتر من موديل في طلب واحد.";
+}
+function hint(){var h=$("bHint");if(!cart.length){h.hidden=true;return}h.hidden=false;h.innerHTML="🛒 عندكم "+cart.length+" قطعة في السلة بإجمالي "+total()+" جنيه. <button type='button'>شوفوا السلة وأتمّوا الطلب</button>";h.querySelector("button").addEventListener("click",function(){hide("buyOv");openCart()})}
+$("bGo").addEventListener("click",function(){
+  if(curSize===null){$("bErr").textContent="اختاروا المقاس الأول عشان نكمل صح 👆";return}
+  var e=custErr();if(e){$("bErr").textContent=e;return}
+  var off=isOff(cur,curSize);
+  var lines=["• كود الطلب: "+curCode, off?"أهلاً Step & Style، عايز أحجز من المتجر:":"أهلاً Step & Style، عايز أشتري من المتجر:","• الموديل: "+cur.name,"• المقاس: "+curSize+(off?" (مش متاح حالياً — حجز للطلبية الجديدة)":""),"• السعر: "+cur.price+" جنيه"].concat(custLines());
+  lines.push(off?"أنا موافق أستنى لحد ما يوصل، من فضلكم أكدولي الحجز.":"من فضلكم أكدولي الشراء، شكراً.");
+  waOpen(lines.join("\n"));
+});
+$("bAdd").addEventListener("click",function(){
+  if(curSize===null){$("bErr").textContent="اختاروا المقاس الأول عشان نكمل صح 👆";return}
+  if(isOff(cur,curSize)){$("bErr").textContent="المقاس ده مش متاح حالياً، فبيتحجز لوحده على واتساب ومش بيتحط في السلة 👆";return}
+  if(cart.some(function(i){return i.id===cur.id&&i.size===curSize})){$("bErr").textContent="الموديل ده بالمقاس ده موجود في السلة خلاص 🛒";return}
+  if(!cart.length)cartCode=makeCode();
+  cart.push({id:cur.id,name:cur.name,size:curSize,price:cur.price});
+  hide("buyOv");toast("اتضاف للسلة 🛒 "+cur.name+" — مقاس "+curSize);cartUI();
+});
+
+/* السلة */
+function total(){return cart.reduce(function(t,i){return t+i.price},0)}
+function cartUI(){
+  $("hbadge").textContent=cart.length;
+  var f=$("fcart");f.hidden=!cart.length;f.textContent="🛒 السلة ("+cart.length+") · "+total()+" جنيه";
+  $("cCode").textContent=cartCode||"—";$("cTotal").textContent=total()+" جنيه";
+  var box=$("cLines");box.innerHTML="";
+  if(!cart.length){box.innerHTML='<p class="note">السلة فاضية. اختاروا موديل ودوسوا «أضف للسلة».</p>';return}
+  cart.forEach(function(i,n){var d=document.createElement("div");d.className="line";d.innerHTML="<div><b>"+esc(i.name)+"</b><small>المقاس: "+i.size+" · "+i.price+" جنيه</small></div><button type='button'>شيلوا</button>";d.querySelector("button").addEventListener("click",function(){cart.splice(n,1);if(!cart.length)cartCode="";cartUI()});box.appendChild(d)});
+}
+function openCart(){$("cErr").textContent="";syncFields();cartUI();show("cartOv")}
+$("hcart").addEventListener("click",openCart);$("fcart").addEventListener("click",openCart);
+$("cGo").addEventListener("click",function(){
+  if(!cart.length){$("cErr").textContent="السلة فاضية — ضيفوا موديل الأول وبعدين أتمّوا الطلب 🛒";return}
+  var e=custErr();if(e){$("cErr").textContent=e;return}
+  var lines=["• كود الطلب: "+cartCode,"أهلاً Step & Style، عايز أشتري من المتجر:"];
+  cart.forEach(function(i,n){lines.push((n+1)+") الموديل: "+i.name+" — المقاس: "+i.size+" — السعر: "+i.price+" جنيه")});
+  lines.push("• الإجمالي: "+total()+" جنيه");lines=lines.concat(custLines());lines.push("من فضلكم أكدولي الشراء، شكراً.");
+  waOpen(lines.join("\n"));
+});
+
+/* فتح وقفل النوافذ */
+function show(id){$(id).hidden=false;document.body.style.overflow="hidden"}
+function hide(id){$(id).hidden=true;if($("buyOv").hidden&&$("cartOv").hidden)document.body.style.overflow=""}
+["buyOv","cartOv"].forEach(function(id){var o=$(id);o.addEventListener("click",function(e){if(e.target===o||e.target.hasAttribute("data-close"))hide(id)})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){hide("buyOv");hide("cartOv")}});
+
+var ask="https://wa.me/"+WA+"?text="+encodeURIComponent("أهلاً Step & Style، عايز أستفسر عن موديل");
+$("hwa").href=ask;$("fwa").href=ask;
+
+/* تحميل البيانات: ملف واحد data/products.json */
+fetch("data/products.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+  PRODUCTS=d.products||[];if(d.whatsapp&&d.whatsapp!==WA){/* الرقم ثابت في الصفحة عن قصد */}
+  if(typeof d.discount==="number")DISCOUNT=d.discount;render("all");cartUI();
+}).catch(function(){$("loadErr").hidden=false;$("count").textContent=""});
+})();
+</script>
+</body>
+</html>
